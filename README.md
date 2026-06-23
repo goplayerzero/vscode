@@ -1,3 +1,10 @@
+> # ⚠️ TEST REPO — DO NOT USE
+> This is a fork of `microsoft/vscode` used **only** as a large test repository for the
+> PlayerZero microVM sandbox hydration / disk benchmarking (ENG-10429). It is **not**
+> maintained and **not** for production use.
+
+---
+
 # Visual Studio Code - Open Source ("Code - OSS")
 [![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc)
 [![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug)
